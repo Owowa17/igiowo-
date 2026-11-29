@@ -110,5 +110,13 @@
         "date": "2026-12-02",
         "market": "HT Under 1.5",
         "league": "Premier"
+    },
+    {
+        "match": "Mardin 1969 vs Sariyer",
+        "time": "17:00",
+        "prob": 70.5,
+        "date": "2026-12-06",
+        "market": "HT Under 1.5",
+        "league": "Turkey2"
     }
 ]
