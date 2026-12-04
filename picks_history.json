@@ -102,5 +102,13 @@
         "date": "2026-12-06",
         "market": "HT Under 1.5",
         "league": "Turkey2"
+    },
+    {
+        "match": "Everton vs Fulham",
+        "time": "14:00",
+        "prob": 71.5,
+        "date": "2026-12-06",
+        "market": "HT Under 1.5",
+        "league": "Premier"
     }
 ]
