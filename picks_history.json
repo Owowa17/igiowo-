@@ -134,5 +134,13 @@
         "date": "2026-12-14",
         "market": "HT Under 1.5",
         "league": "Premier"
+    },
+    {
+        "match": "Leeds vs Fulham",
+        "time": "15:00",
+        "prob": 71.2,
+        "date": "2026-12-19",
+        "market": "HT Under 1.5",
+        "league": "Premier"
     }
 ]
