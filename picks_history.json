@@ -142,5 +142,13 @@
         "date": "2026-12-19",
         "market": "HT Under 1.5",
         "league": "Premier"
+    },
+    {
+        "match": "Sunderland vs Crystal Palace",
+        "time": "14:00",
+        "prob": 70.4,
+        "date": "2026-12-20",
+        "market": "HT Under 1.5",
+        "league": "Premier"
     }
 ]
